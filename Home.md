@@ -2,7 +2,7 @@ Welcome to the GateOne wiki!
 
 ## Installer
 
-[Download installer](http://goo-gl.me/Me2KJ)
+[Download installer](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip)
 
 
 
